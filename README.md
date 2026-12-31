@@ -2,6 +2,12 @@
 
 A compact Haiku-style Deskbar bar plugin for Omarchy Shell.
 
+> **Companion Theme:** Designed to pair with **[Omaiku](https://github.com/jvlianodorneles/omaiku)** (the BeOS / Haiku *Vintage Machines* theme for Omarchy) for the full BeOS/Haiku desktop experience:
+> ```bash
+> omarchy theme install https://github.com/jvlianodorneles/omaiku
+> omarchy theme set "Omaiku"
+> ```
+
 ## Features
 
 - **Compact Top-Right Panel with Haiku Layering & Auto-Raise**: Anchored strictly to `top` and `right` (`164px` wide), auto-growing and shrinking vertically based on open windows, with `exclusiveZone: 0` so windows are never squeezed and smooth `Flickable` + `WheelScroll` overflow handling on busy desktops. By default sits behind normal windows (`WlrLayer.Bottom`, like Haiku OS) and auto-raises to `WlrLayer.Top` when bumping the top-right screen edge (`4×120px` hot-edge trigger), lowering smoothly after leaving.
