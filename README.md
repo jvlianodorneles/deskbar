@@ -113,3 +113,7 @@ rm -rf ~/.config/omarchy/plugins/dorneles.deskbar
 - Renders all dynamic text (`window titles`, `app names`, `Herdr agent labels`, `tray menu labels`, `desktop icon labels`, `tooltips`) with `textFormat: Text.PlainText` and `renderType: Text.NativeRendering`.
 - Uses native Quickshell / Hyprland APIs, bounded `SplitParser` reads with strict byte caps and deadlines (no `StdioCollector`, no `sh -c`/`bash -c`, no `FileView`), and fixed-argv `Util.execArgv` calls with strictly validated window addresses (`^0x[0-9a-f]+$`) and Herdr IDs (`^[A-Za-z0-9_-]{1,64}$`).
 - Persists only Deskbar's `Always on top` / `Auto-raise` flags via `shell.mutateShellConfig`; never edits other user config files automatically.
+
+## License
+
+Licensed under the [MIT License](LICENSE).
