@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "dorneles.deskbar",
+  "name": "Haiku Deskbar",
+  "version": "1.0.0",
+  "author": "dorneles",
+  "description": "Compact Haiku-style top-right Deskbar with app grouping, system tray, and live clock",
+  "homepage": "https://github.com/jvlianodorneles/deskbar",
+  "license": "MIT",
+  "kinds": [
+    "bar"
+  ],
+  "entryPoints": {
+    "bar": "Deskbar.qml"
+  }
+}
